@@ -2,8 +2,8 @@
   "name": "northwind",
   "version": "0.0.0",
   "scripts": {
-    "start": "ng serve",
-    "build": "ng build --aot --optimization",
+    "start": "NODE_OPTIONS=--openssl-legacy-provider ng serve",
+    "build": "NODE_OPTIONS=--openssl-legacy-provider ng build --aot --optimization",
     "run": "node server.js",
     "lint": "ng lint"
   },
